@@ -1,0 +1,5 @@
+{
+  "name": "chinar's planner",
+  "description": "An intelligent daily planner that uses Gemini to organize your raw task list into a structured, productive schedule.",
+  "requestFramePermissions": []
+}
